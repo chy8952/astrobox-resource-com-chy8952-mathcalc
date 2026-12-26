@@ -1,0 +1,121 @@
+{
+  "item": {
+    "id": "com.chy8952.mathcalc",
+    "restype": "quick_app",
+    "name": "数理计算器",
+    "description": "**方寸腕间，高中数理的趁手利器。**\n\n从日常演算到复杂推导，我们将一台真正的科学计算器，精准装进你的手环。离线即用，纯净无扰，陪你从容应对高中阶段的每一次数理化探索。\n\n### 强大算力，抬腕即得\n- **精确演算，不止于近似。** 完整覆盖三角函数、对数、乘方与常见常数，支持优先输出分数与根式（如 `√2/2`、`1/3`、`π`），还原教科书般的标准结果。\n- **方程求解，所见即所得。** 涵盖二三次方程与二三元方程组，实时公式预览，让每一次输入都清晰笃定。\n- **六大模块，一应俱全。** 数列与微积分、复数向量与矩阵、统计概率与回归、数论与化学摩尔——高中高频核心场景，尽在掌握。\n- **理化常数，轻点直达。** 内置 `g`、`c`、`h`、`e`、`k` 等常用常数，一键填入主计算器；搭配单位换算与公式速查，化繁为简。\n\n### 细节之处，亦见匠心\n- **专为 AMOLED 小屏雕琢。** 深邃暗色视觉与大圆角安全区适配，即使在户外强光下，依然锐利清晰。\n- **贴合习惯，从容顺手。** 支持简体中文、繁体中文与英文界面切换，搭配细腻按键震动、光标自由微调、历史记录与 `2 ~ 10` 位小数精度自定义。\n\n纯粹、克制、足够强大。高中阶段，一块不错的腕上计算器，理应如此。",
+    "preview": [
+      "media/预览图.webp",
+      "media/预览图二.webp",
+      "media/预览图三.webp"
+    ],
+    "icon": "media/logo.png",
+    "cover": "media/封面.webp",
+    "author": [
+      {
+        "name": "chy701",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.chy8952.mathcalc.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.chy8952.mathcalc.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.chy8952.mathcalc.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.chy8952.mathcalc.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.chy8952.mathcalc.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.chy8952.mathcalc.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.chy8952.mathcalc.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.chy8952.mathcalc.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.chy8952.mathcalc.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.chy8952.mathcalc.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.chy8952.mathcalc.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws4xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.chy8952.mathcalc.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.chy8952.mathcalc.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.chy8952.mathcalc.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.chy8952.mathcalc.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.chy8952.mathcalc.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {
+    "i18n": {
+      "zh-TW": {
+        "name": "數理計算機",
+        "description": "**方寸腕間，高中數理的稱手利器。**\n\n從日常演算到複雜推導，我們將一台真正的科學計算機，精準裝進你的手環。離線即用，純淨無擾，陪你從容應對高中階段的每一次數理化探索。\n\n### 強大算力，抬腕即得\n- **精確演算，不止於近似。** 完整涵蓋三角函數、對數、次方與常見常數，支援優先輸出分數與根式（如 `√2/2`、`1/3`、`π`），還原教科書般的標準結果。\n- **方程式求解，所見即所得。** 涵蓋一元二、三次方程式與二、三元聯立方程式，即時公式預覽，讓每一次輸入都清晰篤定。\n- **六大模組，一應俱全。** 數列與微積分、複數向量與矩陣、統計機率與迴歸、數論與化學莫耳——高中高頻核心場景，盡在掌握。\n- **理化常數，輕點直達。** 內建 `g`、`c`、`h`、`e`、`k` 等常用常數，一鍵填入主計算機；搭配單位換算與公式速查，化繁為簡。\n\n### 細節之處，亦見匠心\n- **專為 AMOLED 小螢幕雕琢。** 深邃暗色視覺與大圓角安全區適配，即使在戶外強光下，依然銳利清晰。\n- **貼合習慣，從容順手。** 支援簡體中文、繁體中文與英文介面切換，搭配細膩按鍵震動、游標自由微調、歷史紀錄與 `2 ~ 10` 位小數精度自訂。\n\n純粹、克制、足夠強大。高中階段，一款不錯的腕上計算機，理應如此。"
+      },
+      "zh-HK": {
+        "name": "數理計算機",
+        "description": "**方寸腕間，高中數理的稱手利器。**\n\n從日常演算到複雜推導，我們將一台真正的科學計算機，精準裝進你的手環。離線即用，純淨無擾，陪你從容應對高中階段的每一次數理化探索。\n\n### 強大算力，抬腕即得\n- **精確演算，不止於近似。** 完整涵蓋三角函數、對數、次方與常見常數，支援優先輸出分數與根式（如 `√2/2`、`1/3`、`π`），還原教科書般的標準結果。\n- **方程式求解，所見即所得。** 涵蓋一元二、三次方程式與二、三元聯立方程式，即時公式預覽，讓每一次輸入都清晰篤定。\n- **六大模組，一應俱全。** 數列與微積分、複數向量與矩陣、統計機率與迴歸、數論與化學莫耳——高中高頻核心場景，盡在掌握。\n- **理化常數，輕點直達。** 內建 `g`、`c`、`h`、`e`、`k` 等常用常數，一鍵填入主計算機；搭配單位換算與公式速查，化繁為簡。\n\n### 細節之處，亦見匠心\n- **專為 AMOLED 小螢幕雕琢。** 深邃暗色視覺與大圓角安全區適配，即使在戶外強光下，依然銳利清晰。\n- **貼合習慣，從容順手。** 支援簡體中文、繁體中文與英文介面切換，搭配細膩按鍵震動、游標自由微調、歷史紀錄與 `2 ~ 10` 位小數精度自訂。\n\n純粹、克制、足夠強大。高中階段，一款不錯的腕上計算機，理應如此。"
+      },
+      "en": {
+        "name": "Math & Science Calculator",
+        "description": "**High school STEM, right on your wrist.**\n\nFrom quick arithmetic to complex derivations, a true scientific calculator built specifically for your band. Offline, distraction-free, and ready for every math, physics, and chemistry challenge throughout high school.\n\n### Serious power, effortlessly accessible\n- **Exact results, not just estimates.** Full support for trigonometry, logarithms, powers, and key constants, with exact fraction and radical output (such as `√2/2`, `1/3`, `π`) just like your textbook.\n- **Equation solver with live preview.** Solve quadratic, cubic, and 2×2 or 3×3 linear systems while watching your equation take shape in real time.\n- **Six dedicated toolkits.** Sequences & calculus, complex numbers, vectors & matrices, statistics & probability, number theory & molar chemistry—every high school essential in one place.\n- **Constants, one tap away.** Built-in physics and chemistry constants (`g`, `c`, `h`, `e`, `k`, and more) insert straight into the main calculator, alongside quick unit conversions and formula references.\n\n### Crafted down to the pixel\n- **Tailored for AMOLED.** Deep dark visuals and corner-safe layouts stay crisp and legible, even outdoors.\n- **Designed for how you work.** Supports Simplified Chinese, Traditional Chinese, and English, complete with subtle haptic feedback, cursor control, calculation history, and `2–10` decimal precision settings.\n\nPure, focused, and remarkably capable. Everything a great high school calculator on your wrist should be."
+      }
+    },
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
